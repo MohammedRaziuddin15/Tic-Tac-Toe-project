@@ -71,7 +71,7 @@ The game is fully responsive and works smoothly on desktops, tablets, and mobile
 
 ## 👨‍💻 Author
 
-**Mohammed Raziuddin**
+**Mohammad Raziuddin**
 
 ## 📄 License
 
